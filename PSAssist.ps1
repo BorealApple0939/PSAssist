@@ -22,15 +22,28 @@ do {
     Write-host ""
 
     $choice = Read-host "Enter your choice to continue"
-
     switch ($choice) {
         "1" {
-            Write-host "You have selected option 1" -ForegroundColor Green
+            Write-host "Full system diagnostic (45+ minutes)" -ForegroundColor Green
             Repair-Windows
         }
         "2" {
-            Write-host "You have selected option 2" -ForegroundColor Green
-            # Add your code for option 2 here
+            Write-host "Storage check" -ForegroundColor Green
+        }
+        "3" {
+            Write-host "Windows health and repair" -ForegroundColor Green
+        }
+        "4" {
+            Write-host "Disk health and repair" -ForegroundColor Green
+        }
+        "5" {
+            Write-host "Network troubleshooting" -ForegroundColor Green
+        }
+        "6" {
+            Write-host "System performance check" -ForegroundColor Green
+        }
+        "7" {
+            Write-host "Security and Windows Defender" -ForegroundColor Green
         }
         "0" {
             Write-host "Exiting the script." -ForegroundColor Red
