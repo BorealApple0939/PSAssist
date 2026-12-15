@@ -14,24 +14,29 @@ function Repair-Windows {
 #==========================================================================#
 ############################################################################
 
-# Interface to be used for the script
-Write-host ""
-Write-host "Welcome to the PSAssist script. Please select an option from the menu below:"
-Write-host "1. Repair Windows"
-Write-host ""
+do {
+    # Interface to be used for the script
+    Write-host ""
+    Write-host "Welcome to the PSAssist script. Please select an option from the menu below:"
+    Write-host "1. Repair Windows"
+    Write-host ""
 
-$choice = Read-host "Enter your choice to continue"
+    $choice = Read-host "Enter your choice to continue"
 
-switch ($choice) {
-    "1" {
-        Write-host "You have selected option 1"
-        Repair-Windows
+    switch ($choice) {
+        "1" {
+            Write-host "You have selected option 1" -ForegroundColor Green
+            Repair-Windows
+        }
+        "2" {
+            Write-host "You have selected option 2" -ForegroundColor Green
+            # Add your code for option 2 here
+        }
+        "0" {
+            Write-host "Exiting the script." -ForegroundColor Red
+        }
+        default {
+            Write-host "Invalid choice. Please select a valid option." -ForegroundColor Red
+        }
     }
-    "2" {
-        Write-host "You have selected option 2"
-        # Add your code for option 2 here
-    }
-    default {
-        Write-host "Invalid choice. Please select a valid option."
-    }
-}
+} while ($choice -ne "0")
